@@ -2,6 +2,17 @@ baseURL: "https://mirikano.github.io/Mirikano_BLOG/"
 locale: "ja"
 title: "Mirikano_BLOG"
 theme: "papermod"
+enableGitInfo: true
+
+frontmatter:
+  date:
+    - date
+    - :git
+    - publishDate
+  lastmod:
+    - :git
+    - lastmod
+    - date
 
 params:
   defaultTheme: "auto"

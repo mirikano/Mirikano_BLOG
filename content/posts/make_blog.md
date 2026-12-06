@@ -1,5 +1,5 @@
 ---
-draft: true
+draft: false
 title: '【ブログ、作ってみた】'
 tags: ["Hugo", "Git", "GitHub Pages", "Cloudflare Pages", "ブログ構築"]
 ---

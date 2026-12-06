@@ -6,12 +6,12 @@
     <description>Recent content on Mirikano_BLOG</description>
     <generator>Hugo</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 12:24:19 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:46:51 +0900</lastBuildDate>
     <atom:link href="http://localhost:1313/Mirikano_BLOG/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>【就活体験記】</title>
       <link>http://localhost:1313/Mirikano_BLOG/posts/job_hunting/</link>
-      <pubDate>Wed, 02 Dec 2026 12:24:19 +0900</pubDate>
+      <pubDate>Fri, 04 Dec 2026 21:46:51 +0900</pubDate>
       <guid>http://localhost:1313/Mirikano_BLOG/posts/job_hunting/</guid>
       <description>ゲーム業界以外の就活体験記</description>
     </item>
@@ -47,6 +47,90 @@
 &lt;p&gt;　いかがだったでしょうか。　　なんとなくで、書き始めた記事ですが長距離通学の良さ(これを良さと感じる人が何人いるのか分かりませんが)が少しでも伝わればいいなと思います。まあ、人間は意外となんとかなるらしいなと長距離通学をしてて感じます。適応力って本当にすごいですね。&lt;/p&gt;
 &lt;h3 id=&#34;おまけ&#34;&gt;おまけ&lt;/h3&gt;
 &lt;p&gt;散歩とかするのが趣味なのですが、ふと通学時に通過している定期券範囲内の駅全てで散歩したら面白そうだと思って、大学卒業までにやりたいなあと思ったので駅の数を数えてみたのですが、なんと&lt;strong&gt;68&lt;/strong&gt;駅もありました。卒業までに全部散歩することはできるのかな..&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>【ブログ、作ってみた】</title>
+      <link>http://localhost:1313/Mirikano_BLOG/posts/make_blog/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/Mirikano_BLOG/posts/make_blog/</guid>
+      <description>&lt;h2 id=&#34;1-はじめに&#34;&gt;1. はじめに&lt;/h2&gt;
+&lt;p&gt;この記事は &lt;a href=&#34;https://adventar.org/calendars/13087&#34;&gt;K3 Advent Calendar 2026&lt;/a&gt; の7日目の記事です。&lt;/p&gt;
+&lt;p&gt;こんにちは、学部4年のみりかのです。&lt;/p&gt;
+&lt;p&gt;前回の記事では就活体験記を書きましたが、今回は少し技術寄りの話として、「&lt;strong&gt;この自作ブログをどうやって作ったのか&lt;/strong&gt;」についてまとめようと思います。&lt;/p&gt;
+&lt;p&gt;世の中には note やはてなブログ、Qiita など便利なプラットフォームがたくさんあります。それでもあえて自分で環境を構築してブログを作った理由や、実際に使っているツール、運用してみて気づいた&lt;strong&gt;メリット・デメリット&lt;/strong&gt;、そして&lt;strong&gt;今の環境で納得いっていない点と今後の改善案&lt;/strong&gt;などを語っていきたいと思います。&lt;/p&gt;
+&lt;h2 id=&#34;2-なぜ自作ブログを作ったのか&#34;&gt;2. なぜ自作ブログを作ったのか？&lt;/h2&gt;
+&lt;p&gt;既存のサービスではなく、わざわざ自分でブログ環境を構築した理由は大きく2つあります。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;先輩がやっているブログに興味があったから&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;身近な先輩が自分のブログを運営しているのを見て、「自分もこんなふうに発信する場所を持ってみたい！」と興味を持ったのが一番のきっかけです。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;GitやWeb開発の経験を積みたかったから&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;これまで Git を使ったチーム開発や、Webサイトを一から構築・公開する経験があまり多くありませんでした。「それなら、自分のブログを題材にして実際に手を動かしながら学んでしまおう！」と思い立ち、自作に踏み切りました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;3-使用したツールと技術スタック&#34;&gt;3. 使用したツールと技術スタック&lt;/h2&gt;
+&lt;p&gt;現在このブログを動かすために使っているツール群は以下の通りです。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;静的サイトジェネレーター（SSG）：Hugo&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Go言語製の高速な静的サイトジェネレーターです。Markdownで記事を書くと、爆速でHTMLに変換してくれます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;テーマ：（PaperMod）&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;シンプルで読みやすく、設定も分かりやすかったため採用しました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ホスティング（公開先）：GitHub Pages&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;GitHubのリポジトリにコードを置くだけでそのままWebサイトとして公開できるサービスです。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;自動デプロイ：GitHub Actions&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;記事を書いてGitHubに &lt;code&gt;push&lt;/code&gt; するだけで、自動的にHugoのビルドが走り、サイトが更新されるように組んでいます。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;執筆・管理環境：VS Code + Git / GitHub&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;普段使いのMacとWindowsの2端末から同じリポジトリを触れるようにして執筆しています。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;4-ブログ構築にあたって実際にやったこと&#34;&gt;4. ブログ構築にあたって実際にやったこと&lt;/h2&gt;
+&lt;p&gt;ゼロから公開するまでに、大まかに以下のステップを踏みました。&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;ローカル環境の構築&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;まずは自分のPC（Mac / Windows）に Hugo と Git をインストールし、ローカルサーバー（&lt;code&gt;hugo server&lt;/code&gt;）でプレビューが見られる状態を作りました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;テーマの導入と設定ファイルの調整&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;好みのテーマをクローンして適用し、&lt;code&gt;hugo.toml&lt;/code&gt;（設定ファイル）を編集してサイトタイトルやメニュー、プロフィール欄などを整えました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;GitHubリポジトリの作成とGitHub Actionsの設定&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;GitHub上にリポジトリを作成し、プッシュをトリガーにして自動でビルド＆公開が行われるワークフローファイル（YAML）を配置しました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;テスト記事の公開&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;実際にテスト用のMarkdownファイルを書いてプッシュし、数分後に自分のURLで記事が表示されたときはうまくいったことに安心しました。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;5-現在の手段hugo--github-pagesのメリットデメリット&#34;&gt;5. 現在の手段（Hugo + GitHub Pages）のメリット・デメリット&lt;/h2&gt;
+&lt;p&gt;実際に記事を書いて公開まで運用してみて感じた、リアルなメリットとデメリットをまとめます。&lt;/p&gt;
+&lt;h3 id=&#34;メリット&#34;&gt;メリット&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;維持費が完全無料&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;独自ドメインを使わなければ、サーバー代もホスティング代も一切かかりません。学生には非常にありがたいです。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;表示が爆速＆広告ゼロ&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;静的サイトなのでページの切り替えが一瞬です。余計な広告も入らないので、読者にとってもストレスがありません。&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;GitやWeb公開の実践的な勉強になる&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;まさに当初の目的通りですが、ブランチ運用や自動デプロイ（CI/CD）の仕組みを自分のサイトを通じて体験できるのが一番の収穫です。&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
